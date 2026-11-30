@@ -16,8 +16,8 @@ docs/             # English markdown guides (reference content)
 # Work in the web/ directory
 cd web
 
-# Install dependencies
-npm install
+# Install dependencies (reproducible, from web/package-lock.json)
+npm ci
 
 # Development server
 npm run dev
@@ -33,7 +33,8 @@ npm run preview
 
 - **Framework**: Astro 5.x with Starlight
 - **Language**: Spanish in web/, English in docs/
-- **Package manager**: npm (web/package.json)
+- **Package manager**: npm (web/package.json, lockfile versioned)
+- **Node.js**: >=22.23.4 (declared in `engines`)
 
 ## Development Notes
 
